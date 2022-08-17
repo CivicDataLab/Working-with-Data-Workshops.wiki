@@ -5,6 +5,9 @@
 1. [Policy Viz - Data Visualisation Catalog](https://policyviz.com/resources/policyviz-data-visualization-catalog/)
 2. Inclusivity in Data Visualisations - [Blog](https://urban-institute.medium.com/how-can-data-communicators-lead-inclusivity-efforts-for-visualizations-97cb0fe53cbe?source=rss-ed38af6a2b4c------2)
 
+## Data Publication
+1. [How to publish open data: a list of advice and tools](https://github.com/theodi/data-publish-list)
+
 ## Books
 1. Data Action: Using Data for Public Good
 2. [Data Playbook](https://solferinoacademy.com/data-playbook/)
