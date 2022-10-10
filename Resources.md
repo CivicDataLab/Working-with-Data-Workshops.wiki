@@ -9,6 +9,9 @@
 ## Data Publication
 1. [How to publish open data: a list of advice and tools](https://github.com/theodi/data-publish-list)
 
+## Tools
+1. [Tidy Data Tutor](https://tidydatatutor.com/)
+
 ## Books
 1. Data Action: Using Data for Public Good
 2. [Data Playbook](https://solferinoacademy.com/data-playbook/)
