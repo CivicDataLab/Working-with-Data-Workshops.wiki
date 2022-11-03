@@ -8,6 +8,7 @@
 
 ## Data Publication
 1. [How to publish open data: a list of advice and tools](https://github.com/theodi/data-publish-list)
+2. [Sharing Data - What To Do With Your Processed Data](https://the-engine-room.github.io/responsible-data-handbook/assets/pdf/sharing-data-02c.pdf)
 
 ## Tools
 1. [Tidy Data Tutor](https://tidydatatutor.com/)
