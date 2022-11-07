@@ -21,3 +21,4 @@
 1. [R and the Tidyverse for working with data](https://carpentries-incubator.github.io/r-tidyverse-4-datasets)
 2. [Teaching Tech Together](https://teachtogether.tech/en/index.html)
 3. [Data Trail](https://www.datatrail.org/resources/courses)
+4. [Select Star SQL](https://selectstarsql.com/)
