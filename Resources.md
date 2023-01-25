@@ -22,3 +22,4 @@
 2. [Teaching Tech Together](https://teachtogether.tech/en/index.html)
 3. [Data Trail](https://www.datatrail.org/resources/courses)
 4. [Select Star SQL](https://selectstarsql.com/)
+5. [Data science for economists](https://github.com/uo-ec607/lectures)
