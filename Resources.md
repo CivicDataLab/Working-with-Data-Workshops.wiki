@@ -1,5 +1,6 @@
 ## Machine Learning
 1. [MLU-Explain (Visual explanations of core machine learning concepts)](https://mlu-explain.github.io/)
+2. [Design Patterns for ML systems](https://eugeneyan.com/writing/more-patterns/?utm_campaign=Data_Elixir&utm_source=Data_Elixir_433)
 
 ## Data Viz
 1. [Policy Viz - Data Visualisation Catalog](https://policyviz.com/resources/policyviz-data-visualization-catalog/)
@@ -9,6 +10,9 @@
 ## Data Publication
 1. [How to publish open data: a list of advice and tools](https://github.com/theodi/data-publish-list)
 2. [Sharing Data - What To Do With Your Processed Data](https://the-engine-room.github.io/responsible-data-handbook/assets/pdf/sharing-data-02c.pdf)
+
+## Research
+1. [How to conduct surveys](https://scholar.harvard.edu/files/stantcheva/files/How_to_run_surveys_Stantcheva.pdf)
 
 ## Tools
 1. [Tidy Data Tutor](https://tidydatatutor.com/)
