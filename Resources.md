@@ -32,3 +32,4 @@
 
 ## Talks/Webinars
 1. [Data Cleaning Principles - Karl Broman](https://www.youtube.com/watch?v=7Ma8WIDinDc)
+2. [CENTER FOR THE ADVANCED STUDY OF INDIA (CASI) Data Seminar Series - 2023](https://casi.sas.upenn.edu/events/data-seminar-series-2023)
