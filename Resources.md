@@ -16,9 +16,9 @@
 1. [How to conduct surveys](https://scholar.harvard.edu/files/stantcheva/files/How_to_run_surveys_Stantcheva.pdf)
 2. [Anonymisation And Personal Data](https://www.fsd.tuni.fi/en/services/data-management-guidelines/anonymisation-and-identifiers/)
 
-
 ## Tools
 1. [Tidy Data Tutor](https://tidydatatutor.com/)
+2. [AWK - Introduction](https://learnbyexample.github.io/learn_gnuawk/awk-introduction.html)
 
 ## Books
 1. Data Action: Using Data for Public Good
